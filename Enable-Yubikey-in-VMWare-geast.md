@@ -10,6 +10,7 @@ Open the configuration file with a text editor.
 Add the two lines below to the file and save it.
 
 `usb.generic.allowHID = "TRUE"`
+
 `usb.generic.allowLastHID = "TRUE"`
 
 At this point, a non-shared YubiKey or Security Key should be available for passthrough. If not, you may need to manually specify the USB vendor ID and product ID in the configuration file as well. The example below is for a YubiKey 4.
