@@ -80,4 +80,4 @@ Review the name and email, and accept or make changes.
 Enter the default admin PIN again. The green light on the YubiKey will flash while the keys are being written.
 
 **To export your GPG key as RSA public key do the following:**
-gpg --export-ssh-key 1234ABC (where 1234ABC is the key ID of your key)
+`gpg --export-ssh-key` 1234ABC (where 1234ABC is the key ID of your key)
