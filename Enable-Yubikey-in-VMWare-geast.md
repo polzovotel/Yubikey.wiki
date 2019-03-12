@@ -8,6 +8,7 @@ Shut down the virtual machine.
 Locate the VM's .vmx configuration file. For more information, see VMWare's KB article on this.
 Open the configuration file with a text editor.
 Add the two lines below to the file and save it.
+
 `usb.generic.allowHID = "TRUE"`
 `usb.generic.allowLastHID = "TRUE"`
 
